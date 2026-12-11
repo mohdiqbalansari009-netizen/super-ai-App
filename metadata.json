@@ -1,0 +1,6 @@
+{
+  "name": "SUPER AI APP",
+  "description": "An all-in-one global multilingual AI assistant for chat, translation, writing, study, YouTube SEO, and text summarization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
